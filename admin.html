@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Admin Panel</h1>
+
+<h3>Upload Resource</h3>
+
+<form onsubmit="uploadResource(event)">
+  <input type="text" id="subject" placeholder="Subject Name"><br>
+
+  <select id="type">
+    <option value="notes">Notes</option>
+    <option value="assignment">Assignment</option>
+    <option value="pyq">PYQ</option>
+    <option value="ppt">PPT</option>
+  </select><br>
+
+  <input type="text" id="link" placeholder="File/YouTube Link"><br>
+
+  <button type="submit">Upload</button>
+</form>
+
+</body>
+</html>

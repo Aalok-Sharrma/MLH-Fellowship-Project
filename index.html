@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>University Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>University Study Portal</h1>
+
+<div class="filters">
+  <select id="campus">
+    <option>Select Campus</option>
+    <option>Main Campus</option>
+  </select>
+
+  <select id="department">
+    <option>Select Department</option>
+    <option>CSE</option>
+  </select>
+
+  <select id="course">
+    <option>Select Course</option>
+    <option>B.Tech</option>
+  </select>
+
+  <select id="year">
+    <option>Select Year</option>
+    <option>1</option>
+  </select>
+
+  <select id="semester">
+    <option>Select Semester</option>
+    <option>1</option>
+  </select>
+
+  <button onclick="loadSubjects()">Search</button>
+</div>
+
+<div id="results"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
